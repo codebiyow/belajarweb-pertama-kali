@@ -1,0 +1,336 @@
+
+/* default */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    /* color: #ffffff; */
+}
+
+/* all */
+/* Implementasi CSS3: Box Model menggunakan padding */
+.section {
+    padding: 80px 20px;
+}
+
+/* section pertama */
+/* Implementasi CSS3: Linear Gradient */
+.hero-section {
+    background: linear-gradient(to bottom, #a7f3d0, #047857);
+    text-align: center; /*menambahkan text align*/
+    color: #ffffff;
+}
+
+.hero-container {
+    max-width: 600px;
+    margin: 0 auto;
+    height: 600px;
+}
+
+/* materi css font */
+/* Implementasi CSS3: Text Effects menggunakan font properties */
+.nama {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: inherit;
+    font-variant: normal;
+    font-weight: 800;
+    font-size: medium;
+}
+
+/* penjelasan */
+
+/* Implementasi CSS3: Text Effects */
+#penjelasan {
+    letter-spacing: normal;
+    text-decoration: double;
+    letter-spacing: 2px;
+    text-transform: capitalize;
+}
+
+/* Implementasi CSS3: Border Radius */
+.profile-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 4px solid #ffffff;
+}
+
+h1 {
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.tagline {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+/* menambahkan text decoration */
+/* Implementasi CSS3: Border Radius */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #ffffff;
+    color: #0d9488;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* nav */
+/* Implementasi CSS3: Flexbox dan Box Shadow */
+.navbar {
+    background-color: #064e3b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffffff; /* Teks Putih */
+}
+
+/* Implementasi CSS3: Flexbox */
+.navbar .nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar .nav-links li {
+    margin-left: 20px;
+}
+
+.navbar .nav-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* about / tentang */
+/* Implementasi CSS3: Linear Gradient */
+.about-section {
+    background: linear-gradient(to bottom, #047857, #a7f3d0);
+}
+
+/* Implementasi CSS3: Flexbox */
+.about-container {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex; /* Display Flex */
+    justify-content: space-between; /* Between */
+    align-items: center;
+    gap: 40px;
+}
+
+.about-img-box {
+    flex: 1;
+    text-align: center;
+}
+
+/* Implementasi CSS3: Border Radius */
+.profile-img-about {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #ffffff;
+}
+
+.about-text-box {
+    flex: 2;
+}
+
+.about-text-box h2 {
+    font-size: 28px;
+    margin-top: 0;
+}
+
+.about-text-box p {
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+/* kontak */
+/* Implementasi CSS3: Linear Gradient */
+.contact-section {
+    background: linear-gradient(to bottom, #a7f3d0, #047857);
+    color: #000000;
+}
+
+/* Gaya untuk Gambar Float di Bagian Kontak */
+/* Implementasi CSS3: Float dan Border Radius */
+.contact-float-img {
+    float: left;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #fff;
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+
+.contact-container {
+    max-width: 1000px;
+}
+
+/* Implementasi CSS3: Flexbox */
+.contact-container {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.contact-info {
+    flex: 1;
+}
+
+.contact-info h2 {
+    color: #000000;
+    margin-top: 0;
+}
+
+.contact-info p {
+    line-height: 1.6;
+    color: #000000;
+}
+
+/* Implementasi CSS3: Box Model, Border Radius, dan Box Shadow */
+.contact-form-box {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #000000;
+    font-weight: bold;
+}
+
+/* Implementasi CSS3: Border Radius */
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #0d9488;
+    border-radius: 4px;
+    background-color: #f8fafc;
+    color: #000000;
+}
+
+/* Implementasi CSS3: Border Radius */
+.btn-submit {
+    width: 100%;
+    padding: 10px;
+    background-color: #0d9488;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Footer */
+/* Implementasi CSS3: Background Color dan Text Alignment */
+footer {
+    background-color: #064e3b;
+    text-align: center;
+    padding: 15px 0;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+
+
+/* Implementasi CSS3: Sticky Position, Border Radius, dan Box Shadow */
+.sidebar {
+    position: sticky;
+    top: 100px;
+    float: left;
+    width: 42px;
+    margin-left: 20px;
+    margin-right: 15px;
+    padding: 12px 0;
+    background-color: #064e3b;
+    border-radius: 30px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    z-index: 1001;
+}
+
+/* Menghilangkan bullet list */
+.sidebar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Mengatur posisi ikon */
+.sidebar li {
+    text-align: center;
+    margin: 12px 0;
+}
+
+/* Implementasi CSS3: Text Effects dan Border Radius */
+.sidebar a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 18px;
+    width: 34px;
+    height: 34px;
+    margin: auto;
+    border-radius: 50%;
+}
+
+/* Implementasi CSS3: Transition */
+.sidebar a:hover {
+    background-color: #0d9488;
+    transition: 0.3s;
+}
+
+/* Implementasi CSS3: Responsive Design */
+@media screen and (max-width: 768px) {
+    .sidebar {
+        width: 36px;
+        margin-left: 8px;
+        margin-right: 8px;
+    }
+
+    .sidebar a {
+        font-size: 16px;
+        width: 30px;
+        height: 30px;
+    }
+}
