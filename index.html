@@ -1,12 +1,13 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <!-- Implementasi HTML5: Deklarasi DOCTYPE dan Character Encoding -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portofolio - Mochamad Abiyyu Rahman</title>
-
+ <!-- 1. Include jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- 2. Script main.js -->
+    <script src="main.js"></script>
     <!-- Implementasi CSS: Menghubungkan file stylesheet -->
     <link rel="stylesheet" type="text/css" href="style.css">
 
@@ -22,7 +23,13 @@
         <!-- Implementasi HTML5: Section untuk membagi konten halaman -->
         <section id="home" class="section hero-section">
             <div class="hero-container">
-                <img src="saya.jpeg" alt="Mochamad Abiyyu Rahman" class="profile-img">
+                <div class="hero-photo-wrapper" style="display: inline-flex; align-items: center; gap: 12px;">
+                    <img src="saya.jpeg" alt="Mochamad Abiyyu Rahman" class="profile-img">
+                    <button type="button" id="btn-toggle-foto" title="Hide / Show Foto" aria-label="Hide atau tampilkan foto"
+                        style="width: 40px; height: 40px; border-radius: 50%; border: 1px solid #ccc; cursor: pointer; display: inline-flex; align-items: center; justify-content: center;">
+                        <i class="bi bi-eye-slash-fill" id="icon-foto"></i>
+                    </button>
+                </div>
                 <h1 class="nama">Mochamad Abiyyu Rahman</h1>
                 <p class="subtitle">Mari berteman</p>
                 <p class="tagline">Business | Web Dev</p>
@@ -152,5 +159,6 @@
         <p>&copy; 2026 made with ❤️ by Mochamad Abiyyu Rahman</p>
     </footer>
 
+   
 </body>
 </html>
