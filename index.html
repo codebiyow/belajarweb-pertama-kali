@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portofolio - Mochamad Abiyyu Rahman</title>
- <!-- 1. Include jQuery -->
+    <!-- 1. Include jQuery -->
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <!-- 2. Script main.js -->
     <script src="main.js"></script>
@@ -16,11 +16,7 @@
 </head>
 <body>
 
-    <!-- Implementasi HTML5: Header sebagai bagian kepala halaman -->
     <header>
-
-        <!-- Section 1: Beranda -->
-        <!-- Implementasi HTML5: Section untuk membagi konten halaman -->
         <section id="home" class="section hero-section">
             <div class="hero-container">
                 <div class="hero-photo-wrapper" style="display: inline-flex; align-items: center; gap: 12px;">
@@ -39,25 +35,19 @@
         </section>
 
         <!-- Navbar -->
-        <!-- Implementasi HTML5: Nav untuk mendefinisikan navigasi utama -->
         <nav class="navbar">
             <div class="logo">Portofolio</div>
             <ul class="nav-links">
                 <li><a href="#home">Beranda</a></li>
                 <li><a href="#about">Tentang Saya</a></li>
+                <li><a href="#jquery-demo">Menu jQuery</a></li>
                 <li><a href="#contact">Kontak</a></li>
             </ul>
         </nav>
-
     </header>
 
-    <!-- Implementasi HTML5: Main sebagai pembungkus konten utama -->
     <main>
-
-        <!-- Implementasi HTML5: Aside sebagai area sidebar -->
         <aside class="sidebar">
-
-            <!-- Implementasi HTML5: Nav sebagai navigasi sidebar -->
             <nav aria-label="Navigasi samping">
                 <ul>
                     <li>
@@ -65,13 +55,16 @@
                             <i class="bi bi-house-door-fill"></i>
                         </a>
                     </li>
-
                     <li>
                         <a href="#about" title="Tentang Saya" aria-label="Tentang Saya">
                             <i class="bi bi-person-fill"></i>
                         </a>
                     </li>
-
+                    <li>
+                        <a href="#jquery-demo" title="Menu jQuery" aria-label="Menu jQuery">
+                            <i class="bi bi-code-slash"></i>
+                        </a>
+                    </li>
                     <li>
                         <a href="#contact" title="Kontak" aria-label="Kontak">
                             <i class="bi bi-envelope-fill"></i>
@@ -79,11 +72,9 @@
                     </li>
                 </ul>
             </nav>
-
         </aside>
 
         <!-- Section 2: Tentang Saya -->
-        <!-- Implementasi HTML5: Section untuk mengelompokkan informasi tentang diri -->
         <section id="about" class="section about-section">
             <div class="about-container">
                 <div class="about-img-box">
@@ -99,66 +90,100 @@
             </div>
         </section>
 
+        <!-- Section Baru: Menu Animate, Callback, Chaining, Get/Set -->
+        <section id="jquery-demo" class="section" style="padding: 60px 20px;">
+            <div style="max-width: 900px; margin: 0 auto;">
+                <h1 class="kreasi">Mari Berkreasi</h1>
+                <h2>Belajar JavaScript Pengenalan jQuery | W3Schools <i>22/12/26</i> </h2>
+
+                <!-- 1. Animate & Stop -->
+                <div style="margin-top: 25px; padding: 20px; border: 1px solid #ddd; border-radius: 8px;">
+                    <h3>1. Animate() &amp; Stop()</h3>
+                    <button type="button" id="btn-animate" class="btn">Jalankan Animate</button>
+                    <button type="button" id="btn-stop" class="btn">Stop Animate</button>
+                    <div id="box-animate" style="width: 100px; height: 100px; background: #1e3a5f; margin-top: 15px; position: relative; border-radius: 6px;"></div>
+                </div>
+
+                <!-- 2. Callback -->
+                <div style="margin-top: 20px; padding: 20px; border: 1px solid #ddd; border-radius: 8px;">
+                    <h3>2. Callback Function</h3>
+                    <button type="button" id="btn-callback" class="btn">Sembunyikan Teks (Callback)</button>
+                    <p id="teks-callback" style="margin-top: 10px;">
+                        Teks ini akan disembunyikan terlebih dahulu, baru alert muncul setelah animasi selesai.
+                    </p>
+                </div>
+
+                <!-- 3. Chaining -->
+                <div style="margin-top: 20px; padding: 20px; border: 1px solid #ddd; border-radius: 8px;">
+                    <h3>3. Chaining</h3>
+                    <button type="button" id="btn-chaining" class="btn">Jalankan Chaining</button>
+                    <p id="teks-chaining" style="margin-top: 10px; font-weight: bold;">
+                        Teks ini akan berubah warna, slideUp, lalu slideDown dalam satu pernyataan.
+                    </p>
+                </div>
+
+                <!-- 4. Get & Set Content / Attribute -->
+                <div style="margin-top: 20px; padding: 20px; border: 1px solid #ddd; border-radius: 8px;">
+                    <h3>4. Get &amp; Set Content dan Attribute</h3>
+                    <p id="teks-getset">Ini adalah <b>teks contoh</b> untuk Get dan Set.</p>
+                    <p>Input Nama: <input type="text" id="input-getset" value="Abiyyu"></p>
+                    <p>Link: <a href="https://github.com/codebiyow/belajarweb-pertama-kali.git" id="link-getset" target="_blank">Kunjungi Link</a></p>
+
+                    <div style="margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px;">
+                        <!-- Tombol Get -->
+                        <button type="button" id="btn-get-text" class="btn">Get Text</button>
+                        <button type="button" id="btn-get-html" class="btn">Get HTML</button>
+                        <button type="button" id="btn-get-val" class="btn">Get Value</button>
+                        <button type="button" id="btn-get-attr" class="btn">Get Attr href</button>
+
+                        <!-- Tombol Set -->
+                        <button type="button" id="btn-set-text" class="btn">Set Text</button>
+                        <button type="button" id="btn-set-html" class="btn">Set HTML</button>
+                        <button type="button" id="btn-set-val" class="btn">Set Value</button>
+                        <button type="button" id="btn-set-attr" class="btn">Set Attr href</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- Section 3: Kontak -->
-        <!-- Implementasi HTML5: Section untuk informasi dan formulir kontak -->
         <section id="contact" class="section contact-section">
             <div class="contact-container">
                 <div class="contact-info">
                     <h2>Kenapa Harus Menghubungi Saya?</h2>
-
-                    <!-- Gambar dengan class float -->
                     <img src="saya.jpeg" alt="Mochamad Abiyyu Rahman" class="contact-float-img">
-
                     <p>
                         Halo! Kalau kamu nyasar ke halaman web ini, entah karena lagi senggang, gak sengaja klik link, atau emang lagi nyari partner buat ngembangin proyek keren, kamu udah ada di tempat yang bener banget! Jujurly, gabut sendirian itu gak asik, makanya aku bakal seneng banget kalau bisa ngobrol, diskusi, atau tukar pikiran sama kamu.
                     </p>
-
-                    <!-- <p>
-                        Mau bahas soal perkembangan web development terkini, nanya-nanya seputar kode yang bikin pusing, konsultasi ide bisnis digital dari nol, atau sekadar mau ngobrol santai soal kopi favorit juga boleh banget! Intinya, pintu komunikasi selalu terbuka lebar buat siapa aja yang mau nambah relasi positif. Jadi, tunggu apa lagi? Yuk, langsung isi formulir di samping dan kita mulai obrolannya sekarang!
-                    </p> -->
                 </div>
 
-                <!-- Form -->
                 <div class="contact-form-box">
-
-                    <!-- Implementasi HTML5: Form untuk menerima input pengguna -->
                     <form class="contact-form">
-
                         <div class="form-group">
                             <label for="name">Nama:</label>
-
-                            <!-- Implementasi HTML5: Input type text dan atribut required -->
                             <input type="text" id="name" name="name" placeholder="Masukkan nama Anda" required>
                         </div>
 
                         <div class="form-group">
                             <label for="email">Email:</label>
-
-                            <!-- Implementasi HTML5: Input type email untuk validasi email -->
                             <input type="email" id="email" name="email" placeholder="Masukkan email Anda" required>
                         </div>
 
                         <div class="form-group">
                             <label for="message">Pesan:</label>
-
-                            <!-- Implementasi HTML5: Textarea untuk memasukkan pesan -->
                             <textarea id="message" name="message" rows="4" placeholder="Tulis pesan Anda..." required></textarea>
                         </div>
 
                         <button type="submit" class="btn-submit">Kirim Pesan</button>
-
                     </form>
                 </div>
             </div>
         </section>
-
     </main>
 
-    <!-- Implementasi HTML5: Footer sebagai bagian penutup halaman -->
     <footer>
         <p>&copy; 2026 made with ❤️ by Mochamad Abiyyu Rahman</p>
     </footer>
 
-   
 </body>
 </html>
